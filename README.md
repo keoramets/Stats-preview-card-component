@@ -4,7 +4,7 @@
 
 A compact analytics card that combines a tinted photograph with three headline metrics.
 
-[![Stats preview card homepage](https://raw.githubusercontent.com/keoramets/julius-portfolio-website/bf85e342d9e8867324977ae8ba4236f391b25b3c/docs/previews/Stats-preview-card-component.jpg)](https://keoramets.github.io/Stats-preview-card-component/)
+[![Stats preview card homepage](https://raw.githubusercontent.com/keoramets/julius-portfolio-website/main/docs/previews/Stats-preview-card-component.jpg)](https://keoramets.github.io/Stats-preview-card-component/)
 
 ## Try it
 
